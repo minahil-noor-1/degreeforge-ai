@@ -1,0 +1,81 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+# Node
+node_modules/
+dist/
+.vite/
+# IDE / OS
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+# Data (future phases)
+*.db
+*.sqlite3
+chroma_db/
+knowledge/uploads/*
+!knowledge/uploads/.gitkeep
+
+# Generated runtime verification reports
+verification_results/
+
+
+# Local environments, secrets, and generated state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets.json
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.vite/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+runtime/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.log
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+
+# Public deployment safety
+.env
+.env.*
+!.env.example
+runtime/
+*.sqlite*
+*.db
+*.pem
+*.key
+*.log
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+.venv/
+.pytest_cache/
+reports/
+knowledge/uploads/*
+!knowledge/uploads/.gitkeep

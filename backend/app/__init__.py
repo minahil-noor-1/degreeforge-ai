@@ -1,0 +1,1 @@
+"""DegreeForge AI — FastAPI application."""

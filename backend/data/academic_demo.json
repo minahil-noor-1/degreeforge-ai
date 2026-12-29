@@ -1,0 +1,670 @@
+{
+  "schema_version": "2.0.0",
+  "institution": "Fictional Northbridge University \u2014 synthetic demonstration",
+  "program": "BS Software Engineering (Synthetic)",
+  "notice": "Entire dataset, course requirements, timetable blocks, and policies are invented for software testing. Not UCP or any real university policy.",
+  "policy": {
+    "credits_required": 128,
+    "max_credits_per_term": 18,
+    "min_credit_limit": 3,
+    "recommended_credits_per_term": 15,
+    "initial_term": 6,
+    "maximum_planning_terms": 10
+  },
+  "student": {
+    "id": "DEMO-0001",
+    "name": "Ayesha Khan",
+    "semester": 6,
+    "cgpa": 3.25,
+    "completed_courses": [
+      "CS101",
+      "CS102",
+      "CS103",
+      "CS110",
+      "CS120",
+      "CS130",
+      "CS140",
+      "CS150",
+      "CS160",
+      "CS170",
+      "CS180",
+      "CS190",
+      "MA101",
+      "MA102",
+      "MA201",
+      "MA202",
+      "PH101",
+      "EN101",
+      "EN102",
+      "IS101",
+      "SE101",
+      "SE102",
+      "MG101",
+      "UC101",
+      "CS111",
+      "CS121",
+      "CS131",
+      "CS141",
+      "CS151",
+      "PH111",
+      "SE111",
+      "CS161"
+    ],
+    "failed_courses": [
+      "CS201"
+    ],
+    "momentum": [
+      {
+        "term": "S1",
+        "gpa": 2.65
+      },
+      {
+        "term": "S2",
+        "gpa": 2.92
+      },
+      {
+        "term": "S3",
+        "gpa": 3.05
+      },
+      {
+        "term": "S4",
+        "gpa": 3.25
+      }
+    ]
+  },
+  "courses": [
+    {
+      "code": "CS101",
+      "name": "Programming Fundamentals",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS102",
+      "name": "Object-Oriented Programming",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS103",
+      "name": "Data & Information Basics",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS110",
+      "name": "Discrete Structures",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS120",
+      "name": "Digital Logic Design",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS130",
+      "name": "Computer Organization",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS140",
+      "name": "Web Development Fundamentals",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS150",
+      "name": "Computer Architecture",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS160",
+      "name": "Human Computer Interaction",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS170",
+      "name": "Numerical Computing",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS180",
+      "name": "Data Communication",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS190",
+      "name": "Introduction to Databases",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "MA101",
+      "name": "Calculus I",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "MA102",
+      "name": "Calculus II",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "MA201",
+      "name": "Linear Algebra",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "MA202",
+      "name": "Probability and Statistics",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "PH101",
+      "name": "Applied Physics",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "EN101",
+      "name": "Communication Skills",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "EN102",
+      "name": "Technical Writing",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "IS101",
+      "name": "Ethics and Society",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "SE101",
+      "name": "Introduction to Software Engineering",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "SE102",
+      "name": "Requirements Engineering",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "MG101",
+      "name": "Management Principles",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "UC101",
+      "name": "General Education Elective",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS111",
+      "name": "Programming Lab",
+      "credits": 1,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS121",
+      "name": "Digital Logic Lab",
+      "credits": 1,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS131",
+      "name": "Architecture Lab",
+      "credits": 1,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS141",
+      "name": "Web Development Lab",
+      "credits": 1,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS151",
+      "name": "Computer Organization Lab",
+      "credits": 1,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "PH111",
+      "name": "Physics Lab",
+      "credits": 1,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "SE111",
+      "name": "Software Tools Lab",
+      "credits": 1,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS161",
+      "name": "Interface Design Lab",
+      "credits": 1,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [],
+      "category": "completed"
+    },
+    {
+      "code": "CS201",
+      "name": "Data Structures",
+      "credits": 3,
+      "prerequisites": [
+        "CS102"
+      ],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "09:00",
+          "end": "10:30"
+        }
+      ],
+      "category": "core"
+    },
+    {
+      "code": "CS220",
+      "name": "Database Systems",
+      "credits": 3,
+      "prerequisites": [
+        "CS102"
+      ],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "09:00",
+          "end": "10:30"
+        }
+      ],
+      "category": "core"
+    },
+    {
+      "code": "CS221",
+      "name": "Database Systems Lab",
+      "credits": 1,
+      "prerequisites": [
+        "CS220"
+      ],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Thu",
+          "start": "10:30",
+          "end": "12:00"
+        }
+      ],
+      "category": "lab"
+    },
+    {
+      "code": "CS270",
+      "name": "Operating Systems",
+      "credits": 3,
+      "prerequisites": [
+        "CS150"
+      ],
+      "offering": "even",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "11:00",
+          "end": "12:30"
+        }
+      ],
+      "category": "core"
+    },
+    {
+      "code": "CS271",
+      "name": "Operating Systems Lab",
+      "credits": 1,
+      "prerequisites": [
+        "CS270"
+      ],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Fri",
+          "start": "09:00",
+          "end": "10:30"
+        }
+      ],
+      "category": "lab"
+    },
+    {
+      "code": "SE210",
+      "name": "Software Engineering Practice",
+      "credits": 3,
+      "prerequisites": [
+        "SE101"
+      ],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "09:00",
+          "end": "10:30"
+        }
+      ],
+      "category": "core"
+    },
+    {
+      "code": "EL301",
+      "name": "Technical Elective I",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "11:00",
+          "end": "12:30"
+        }
+      ],
+      "category": "elective"
+    },
+    {
+      "code": "CS302",
+      "name": "Design & Analysis of Algorithms",
+      "credits": 3,
+      "prerequisites": [
+        "CS201"
+      ],
+      "offering": "odd",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "09:00",
+          "end": "10:30"
+        }
+      ],
+      "category": "core"
+    },
+    {
+      "code": "AI310",
+      "name": "Artificial Intelligence",
+      "credits": 3,
+      "prerequisites": [
+        "CS201",
+        "MA202"
+      ],
+      "offering": "odd",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "09:00",
+          "end": "10:30"
+        }
+      ],
+      "category": "core"
+    },
+    {
+      "code": "CS331",
+      "name": "Computer Networks",
+      "credits": 3,
+      "prerequisites": [
+        "CS270"
+      ],
+      "offering": "odd",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "11:00",
+          "end": "12:30"
+        }
+      ],
+      "category": "core"
+    },
+    {
+      "code": "CS332",
+      "name": "Networks Lab",
+      "credits": 1,
+      "prerequisites": [
+        "CS331"
+      ],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Thu",
+          "start": "09:00",
+          "end": "10:30"
+        }
+      ],
+      "category": "lab"
+    },
+    {
+      "code": "AI401",
+      "name": "Machine Learning",
+      "credits": 3,
+      "prerequisites": [
+        "AI310",
+        "MA201"
+      ],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Tue",
+          "start": "11:00",
+          "end": "12:30"
+        }
+      ],
+      "category": "core"
+    },
+    {
+      "code": "SE401",
+      "name": "Final Year Project I",
+      "credits": 3,
+      "prerequisites": [
+        "SE210",
+        "CS302"
+      ],
+      "offering": "even",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "11:00",
+          "end": "12:30"
+        }
+      ],
+      "category": "project"
+    },
+    {
+      "code": "SE402",
+      "name": "Final Year Project II",
+      "credits": 3,
+      "prerequisites": [
+        "SE401"
+      ],
+      "offering": "odd",
+      "meetings": [
+        {
+          "day": "Mon",
+          "start": "11:00",
+          "end": "12:30"
+        }
+      ],
+      "category": "project"
+    },
+    {
+      "code": "EL320",
+      "name": "University Elective",
+      "credits": 3,
+      "prerequisites": [],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Thu",
+          "start": "13:00",
+          "end": "14:30"
+        }
+      ],
+      "category": "elective"
+    },
+    {
+      "code": "EL401",
+      "name": "Professional Elective",
+      "credits": 3,
+      "prerequisites": [
+        "SE210"
+      ],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Thu",
+          "start": "14:30",
+          "end": "16:00"
+        }
+      ],
+      "category": "elective"
+    },
+    {
+      "code": "IN401",
+      "name": "Internship Preparation",
+      "credits": 3,
+      "prerequisites": [
+        "SE210"
+      ],
+      "offering": "every",
+      "meetings": [
+        {
+          "day": "Fri",
+          "start": "11:00",
+          "end": "12:30"
+        }
+      ],
+      "category": "project"
+    },
+    {
+      "code": "CS440",
+      "name": "Cloud Computing",
+      "credits": 3,
+      "prerequisites": [
+        "CS331"
+      ],
+      "offering": "even",
+      "meetings": [
+        {
+          "day": "Wed",
+          "start": "11:00",
+          "end": "12:30"
+        }
+      ],
+      "category": "core"
+    }
+  ]
+}

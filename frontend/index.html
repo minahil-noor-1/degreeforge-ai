@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080d19" />
+    <script>
+      // Apply appearance before React mounts to prevent a light/dark flash.
+      try {
+        var p = localStorage.getItem('degreeforge_theme') || 'dark';
+        var light = p === 'light' || (p !== 'dark' && matchMedia('(prefers-color-scheme: light)').matches);
+        document.documentElement.dataset.theme = light ? 'light' : 'dark';
+        document.documentElement.style.colorScheme = light ? 'light' : 'dark';
+        document.querySelector('meta[name="theme-color"]').content = light ? '#f4f7fc' : '#080d19';
+      } catch (_) { document.documentElement.dataset.theme='dark'; }
+    </script>
+    <meta name="description" content="DegreeForge AI — a multi-agent academic planning studio." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>DegreeForge AI — Academic Intelligence Studio</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

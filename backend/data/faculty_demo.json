@@ -1,0 +1,1154 @@
+{
+  "synthetic": true,
+  "term_label": "Synthetic Academic Term — Expanded Teaching Operations",
+  "notice": "All instructors, preferences, sections, rooms and availability are synthetic demonstration data; not official UCP assignments.",
+  "days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri"
+  ],
+  "slots": [
+    "08:00",
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00"
+  ],
+  "teachers": [
+    {
+      "id": "T01",
+      "name": "Dr. Aisha Khan",
+      "specialization": "Programming & Algorithms",
+      "qualified_courses": [
+        "CS201",
+        "CS302",
+        "CS101",
+        "CS102",
+        "CS110"
+      ],
+      "max_weekly_sessions": 9,
+      "unavailable": [
+        "Tue:09:00",
+        "Wed:13:00"
+      ],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00"
+      ],
+      "preferred_courses": [
+        "CS201",
+        "CS302"
+      ]
+    },
+    {
+      "id": "T02",
+      "name": "Dr. Hamza Ali",
+      "specialization": "Databases",
+      "qualified_courses": [
+        "CS220",
+        "CS221",
+        "CS190",
+        "MA201",
+        "CS140"
+      ],
+      "max_weekly_sessions": 9,
+      "unavailable": [
+        "Mon:13:00"
+      ],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00"
+      ],
+      "preferred_courses": [
+        "CS220",
+        "CS221"
+      ]
+    },
+    {
+      "id": "T03",
+      "name": "Dr. Sara Malik",
+      "specialization": "Systems",
+      "qualified_courses": [
+        "CS270",
+        "CS271",
+        "CS130",
+        "CS111",
+        "CS140"
+      ],
+      "max_weekly_sessions": 9,
+      "unavailable": [
+        "Thu:09:00"
+      ],
+      "preferred_days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "preferred_slots": [
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00"
+      ],
+      "preferred_courses": [
+        "CS270",
+        "CS271"
+      ]
+    },
+    {
+      "id": "T04",
+      "name": "Dr. Bilal Ahmed",
+      "specialization": "Artificial Intelligence",
+      "qualified_courses": [
+        "AI310",
+        "AI401",
+        "CS440",
+        "CS302"
+      ],
+      "max_weekly_sessions": 9,
+      "unavailable": [
+        "Fri:14:00"
+      ],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00"
+      ],
+      "preferred_courses": [
+        "AI310",
+        "AI401"
+      ]
+    },
+    {
+      "id": "T05",
+      "name": "Dr. Hina Raza",
+      "specialization": "Computer Networks",
+      "qualified_courses": [
+        "CS331",
+        "CS332",
+        "CS180",
+        "CS110"
+      ],
+      "max_weekly_sessions": 9,
+      "unavailable": [
+        "Wed:09:00"
+      ],
+      "preferred_days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "preferred_slots": [
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00"
+      ],
+      "preferred_courses": [
+        "CS331",
+        "CS332"
+      ]
+    },
+    {
+      "id": "T06",
+      "name": "Dr. Omar Farooq",
+      "specialization": "Software Engineering",
+      "qualified_courses": [
+        "SE210",
+        "SE401",
+        "SE402",
+        "IN401",
+        "EL401"
+      ],
+      "max_weekly_sessions": 9,
+      "unavailable": [
+        "Tue:14:00"
+      ],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00"
+      ],
+      "preferred_courses": [
+        "SE210",
+        "SE401"
+      ]
+    },
+    {
+      "id": "T07",
+      "name": "Ms. Mariam Iqbal",
+      "specialization": "Computing Core",
+      "qualified_courses": [
+        "CS201",
+        "CS220",
+        "CS270",
+        "CS331",
+        "CS140"
+      ],
+      "max_weekly_sessions": 9,
+      "unavailable": [
+        "Mon:09:00"
+      ],
+      "preferred_days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00"
+      ],
+      "preferred_courses": [
+        "CS201",
+        "CS220"
+      ]
+    },
+    {
+      "id": "T08",
+      "name": "Mr. Hassan Noor",
+      "specialization": "AI & Project Delivery",
+      "qualified_courses": [
+        "AI310",
+        "AI401",
+        "SE210",
+        "SE401",
+        "CS440",
+        "SE402"
+      ],
+      "max_weekly_sessions": 9,
+      "unavailable": [
+        "Fri:09:00"
+      ],
+      "preferred_days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "preferred_slots": [
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00",
+        "14:00"
+      ],
+      "preferred_courses": [
+        "AI310",
+        "AI401"
+      ]
+    },
+    {
+      "id": "T09",
+      "name": "Dr. Maryam Saleem",
+      "specialization": "Foundations",
+      "qualified_courses": [
+        "CS101",
+        "CS102",
+        "CS111",
+        "CS110"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "CS101",
+        "CS102"
+      ]
+    },
+    {
+      "id": "T10",
+      "name": "Dr. Zain Abbas",
+      "specialization": "Algorithms",
+      "qualified_courses": [
+        "CS201",
+        "CS302",
+        "MA201",
+        "CS102"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "CS201",
+        "CS302"
+      ]
+    },
+    {
+      "id": "T11",
+      "name": "Ms. Areeba Tariq",
+      "specialization": "Databases",
+      "qualified_courses": [
+        "CS220",
+        "CS221",
+        "CS140",
+        "MA201"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "CS220",
+        "CS221"
+      ]
+    },
+    {
+      "id": "T12",
+      "name": "Dr. Saad Qureshi",
+      "specialization": "Systems & Networking",
+      "qualified_courses": [
+        "CS270",
+        "CS271",
+        "CS331",
+        "CS332"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "CS270",
+        "CS271"
+      ]
+    },
+    {
+      "id": "T13",
+      "name": "Dr. Noor Hassan",
+      "specialization": "AI & Cloud",
+      "qualified_courses": [
+        "AI310",
+        "AI401",
+        "CS440",
+        "CS302"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "AI310",
+        "AI401"
+      ]
+    },
+    {
+      "id": "T14",
+      "name": "Ms. Sidra Naveed",
+      "specialization": "Software Projects",
+      "qualified_courses": [
+        "SE210",
+        "SE401",
+        "SE402",
+        "IN401",
+        "EL401"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "SE210",
+        "SE401"
+      ]
+    },
+    {
+      "id": "T15",
+      "name": "Dr. Ahmed Rafi",
+      "specialization": "Mathematics",
+      "qualified_courses": [
+        "MA101",
+        "MA201",
+        "CS110",
+        "EN101"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "MA101",
+        "MA201"
+      ]
+    },
+    {
+      "id": "T16",
+      "name": "Ms. Eman Yousaf",
+      "specialization": "Communication & Web",
+      "qualified_courses": [
+        "EN101",
+        "CS140",
+        "MA101",
+        "MA201"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "EN101",
+        "CS140"
+      ]
+    },
+    {
+      "id": "T17",
+      "name": "Mr. Usman Sheikh",
+      "specialization": "Computing Laboratories",
+      "qualified_courses": [
+        "CS111",
+        "CS221",
+        "CS271",
+        "CS332"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "CS111",
+        "CS221"
+      ]
+    },
+    {
+      "id": "T18",
+      "name": "Dr. Sana Siddiqui",
+      "specialization": "Applied Computing",
+      "qualified_courses": [
+        "AI310",
+        "CS302",
+        "CS440",
+        "SE402",
+        "IN401",
+        "EL401"
+      ],
+      "max_weekly_sessions": 8,
+      "unavailable": [],
+      "preferred_days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "preferred_slots": [
+        "09:00",
+        "10:00",
+        "11:00",
+        "12:00",
+        "13:00"
+      ],
+      "preferred_courses": [
+        "AI310",
+        "CS302"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "L101",
+      "name": "Lecture Hall 101",
+      "room_type": "lecture",
+      "capacity": 45,
+      "unavailable": []
+    },
+    {
+      "id": "L102",
+      "name": "Lecture Hall 102",
+      "room_type": "lecture",
+      "capacity": 42,
+      "unavailable": [
+        "Thu:13:00"
+      ]
+    },
+    {
+      "id": "L103",
+      "name": "Lecture Hall 103",
+      "room_type": "lecture",
+      "capacity": 38,
+      "unavailable": []
+    },
+    {
+      "id": "L201",
+      "name": "Lecture Hall 201",
+      "room_type": "lecture",
+      "capacity": 60,
+      "unavailable": []
+    },
+    {
+      "id": "LAB1",
+      "name": "Computing Lab 1",
+      "room_type": "lab",
+      "capacity": 30,
+      "unavailable": [
+        "Fri:14:00"
+      ]
+    },
+    {
+      "id": "LAB2",
+      "name": "Computing Lab 2",
+      "room_type": "lab",
+      "capacity": 28,
+      "unavailable": []
+    },
+    {
+      "id": "L104",
+      "name": "Lecture Hall 104",
+      "room_type": "lecture",
+      "capacity": 48,
+      "unavailable": []
+    },
+    {
+      "id": "L105",
+      "name": "Lecture Hall 105",
+      "room_type": "lecture",
+      "capacity": 50,
+      "unavailable": []
+    },
+    {
+      "id": "L202",
+      "name": "Lecture Hall 202",
+      "room_type": "lecture",
+      "capacity": 55,
+      "unavailable": []
+    },
+    {
+      "id": "L203",
+      "name": "Seminar Hall 203",
+      "room_type": "lecture",
+      "capacity": 35,
+      "unavailable": []
+    },
+    {
+      "id": "LAB3",
+      "name": "Computing Lab 3",
+      "room_type": "lab",
+      "capacity": 32,
+      "unavailable": []
+    },
+    {
+      "id": "LAB4",
+      "name": "Computing Lab 4",
+      "room_type": "lab",
+      "capacity": 36,
+      "unavailable": []
+    }
+  ],
+  "sections": [
+    {
+      "id": "CS101-S1-A",
+      "course_code": "CS101",
+      "label": "Section A",
+      "cohort": "BSCS-S1-A",
+      "students": 32,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS102-S1-A",
+      "course_code": "CS102",
+      "label": "Section A",
+      "cohort": "BSCS-S1-A",
+      "students": 37,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS110-S1-A",
+      "course_code": "CS110",
+      "label": "Section A",
+      "cohort": "BSCS-S1-A",
+      "students": 33,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "MA101-S1-A",
+      "course_code": "MA101",
+      "label": "Section A",
+      "cohort": "BSCS-S1-A",
+      "students": 38,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "EN101-S1-A",
+      "course_code": "EN101",
+      "label": "Section A",
+      "cohort": "BSCS-S1-A",
+      "students": 34,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS111-S1-A",
+      "course_code": "CS111",
+      "label": "Lab A",
+      "cohort": "BSCS-S1-A",
+      "students": 31,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS101-S1-B",
+      "course_code": "CS101",
+      "label": "Section B",
+      "cohort": "BSCS-S1-B",
+      "students": 34,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS102-S1-B",
+      "course_code": "CS102",
+      "label": "Section B",
+      "cohort": "BSCS-S1-B",
+      "students": 39,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS110-S1-B",
+      "course_code": "CS110",
+      "label": "Section B",
+      "cohort": "BSCS-S1-B",
+      "students": 35,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "MA101-S1-B",
+      "course_code": "MA101",
+      "label": "Section B",
+      "cohort": "BSCS-S1-B",
+      "students": 40,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "EN101-S1-B",
+      "course_code": "EN101",
+      "label": "Section B",
+      "cohort": "BSCS-S1-B",
+      "students": 36,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS111-S1-B",
+      "course_code": "CS111",
+      "label": "Lab B",
+      "cohort": "BSCS-S1-B",
+      "students": 25,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS201-A",
+      "course_code": "CS201",
+      "label": "Section A",
+      "cohort": "BSCS-S3-A",
+      "students": 32,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS220-A",
+      "course_code": "CS220",
+      "label": "Section A",
+      "cohort": "BSCS-S3-A",
+      "students": 37,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS221-A",
+      "course_code": "CS221",
+      "label": "Lab A",
+      "cohort": "BSCS-S3-A",
+      "students": 30,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "SE210-S3-A",
+      "course_code": "SE210",
+      "label": "Section A",
+      "cohort": "BSCS-S3-A",
+      "students": 38,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "MA201-S3-A",
+      "course_code": "MA201",
+      "label": "Section A",
+      "cohort": "BSCS-S3-A",
+      "students": 34,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS140-S3-A",
+      "course_code": "CS140",
+      "label": "Section A",
+      "cohort": "BSCS-S3-A",
+      "students": 39,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS201-B",
+      "course_code": "CS201",
+      "label": "Section B",
+      "cohort": "BSCS-S3-B",
+      "students": 34,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS220-S3-B",
+      "course_code": "CS220",
+      "label": "Section B",
+      "cohort": "BSCS-S3-B",
+      "students": 39,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS221-S3-B",
+      "course_code": "CS221",
+      "label": "Lab B",
+      "cohort": "BSCS-S3-B",
+      "students": 24,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "SE210-B",
+      "course_code": "SE210",
+      "label": "Section B",
+      "cohort": "BSCS-S3-B",
+      "students": 40,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "MA201-S3-B",
+      "course_code": "MA201",
+      "label": "Section B",
+      "cohort": "BSCS-S3-B",
+      "students": 36,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS140-S3-B",
+      "course_code": "CS140",
+      "label": "Section B",
+      "cohort": "BSCS-S3-B",
+      "students": 32,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS270-A",
+      "course_code": "CS270",
+      "label": "Section A",
+      "cohort": "BSCS-S5-A",
+      "students": 32,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS271-A",
+      "course_code": "CS271",
+      "label": "Lab A",
+      "cohort": "BSCS-S5-A",
+      "students": 27,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "AI310-S5-A",
+      "course_code": "AI310",
+      "label": "Section A",
+      "cohort": "BSCS-S5-A",
+      "students": 33,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS331-S5-A",
+      "course_code": "CS331",
+      "label": "Section A",
+      "cohort": "BSCS-S5-A",
+      "students": 38,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS332-S5-A",
+      "course_code": "CS332",
+      "label": "Lab A",
+      "cohort": "BSCS-S5-A",
+      "students": 28,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS302-S5-A",
+      "course_code": "CS302",
+      "label": "Section A",
+      "cohort": "BSCS-S5-A",
+      "students": 39,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS270-S5-B",
+      "course_code": "CS270",
+      "label": "Section B",
+      "cohort": "BSCS-S5-B",
+      "students": 34,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS271-S5-B",
+      "course_code": "CS271",
+      "label": "Lab B",
+      "cohort": "BSCS-S5-B",
+      "students": 29,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "AI310-A",
+      "course_code": "AI310",
+      "label": "Section B",
+      "cohort": "BSCS-S5-B",
+      "students": 35,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS331-A",
+      "course_code": "CS331",
+      "label": "Section B",
+      "cohort": "BSCS-S5-B",
+      "students": 40,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS332-A",
+      "course_code": "CS332",
+      "label": "Lab B",
+      "cohort": "BSCS-S5-B",
+      "students": 30,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS302-S5-B",
+      "course_code": "CS302",
+      "label": "Section B",
+      "cohort": "BSCS-S5-B",
+      "students": 32,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "AI401-A",
+      "course_code": "AI401",
+      "label": "Section A",
+      "cohort": "BSCS-S7-A",
+      "students": 32,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "SE401-A",
+      "course_code": "SE401",
+      "label": "Lab A",
+      "cohort": "BSCS-S7-A",
+      "students": 27,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS440-S7-A",
+      "course_code": "CS440",
+      "label": "Section A",
+      "cohort": "BSCS-S7-A",
+      "students": 33,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "EL401-S7-A",
+      "course_code": "EL401",
+      "label": "Section A",
+      "cohort": "BSCS-S7-A",
+      "students": 38,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "IN401-S7-A",
+      "course_code": "IN401",
+      "label": "Section A",
+      "cohort": "BSCS-S7-A",
+      "students": 34,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "SE402-S7-A",
+      "course_code": "SE402",
+      "label": "Section A",
+      "cohort": "BSCS-S7-A",
+      "students": 39,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "AI401-S7-B",
+      "course_code": "AI401",
+      "label": "Section B",
+      "cohort": "BSCS-S7-B",
+      "students": 34,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "SE401-S7-B",
+      "course_code": "SE401",
+      "label": "Lab B",
+      "cohort": "BSCS-S7-B",
+      "students": 29,
+      "room_type": "lab",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "CS440-S7-B",
+      "course_code": "CS440",
+      "label": "Section B",
+      "cohort": "BSCS-S7-B",
+      "students": 35,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "EL401-S7-B",
+      "course_code": "EL401",
+      "label": "Section B",
+      "cohort": "BSCS-S7-B",
+      "students": 40,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "IN401-S7-B",
+      "course_code": "IN401",
+      "label": "Section B",
+      "cohort": "BSCS-S7-B",
+      "students": 36,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    },
+    {
+      "id": "SE402-S7-B",
+      "course_code": "SE402",
+      "label": "Section B",
+      "cohort": "BSCS-S7-B",
+      "students": 32,
+      "room_type": "lecture",
+      "weekly_sessions": 2
+    }
+  ],
+  "seed_assignments": [
+    {
+      "section_id": "CS201-A",
+      "occurrence": 1,
+      "teacher_id": "T01",
+      "room_id": "L101",
+      "day": "Mon",
+      "slot": "09:00"
+    },
+    {
+      "section_id": "CS220-A",
+      "occurrence": 1,
+      "teacher_id": "T02",
+      "room_id": "L102",
+      "day": "Mon",
+      "slot": "10:00"
+    },
+    {
+      "section_id": "CS221-A",
+      "occurrence": 1,
+      "teacher_id": "T02",
+      "room_id": "LAB1",
+      "day": "Tue",
+      "slot": "10:00"
+    },
+    {
+      "section_id": "CS270-A",
+      "occurrence": 1,
+      "teacher_id": "T03",
+      "room_id": "L201",
+      "day": "Mon",
+      "slot": "09:00"
+    },
+    {
+      "section_id": "AI310-A",
+      "occurrence": 1,
+      "teacher_id": "T04",
+      "room_id": "L103",
+      "day": "Tue",
+      "slot": "09:00"
+    }
+  ]
+}

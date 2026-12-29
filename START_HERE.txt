@@ -1,0 +1,5 @@
+1. Install Python (3.12 or 3.13) and Node.js.
+2. Run setup_windows.bat.
+3. Configure an LLM API key (Groq or OpenRouter) in .env to get live AI responses.
+4. Run run_windows.bat.
+5. Open http://127.0.0.1:5173.
